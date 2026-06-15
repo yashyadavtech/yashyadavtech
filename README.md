@@ -2,7 +2,7 @@
 
 ### 🚀 About Me
 - 🎓 BCA Student focusing on building core software engineering skills.
-- 📍 Based in Noida, India.
+- 📍 Gawan, Uttar Pradesh, India.
 - ⚡ Fun fact: I love modifying code to see exactly how things break and work under the hood!
 
 ---
