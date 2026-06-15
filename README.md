@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Yash Kumar Yadav 👋
 
-<!--
-**yashyadavtech/yashyadavtech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 About Me
+- 🎓 BCA Student focusing on building core software engineering skills.
+- 📍 Based in Noida, India.
+- ⚡ Fun fact: I love modifying code to see exactly how things break and work under the hood!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Skills
+
+- **Languages:** C++, SQL, HTML
+- **Currently Learning:** CSS, JavaScript
+- **Focus Areas:** Data Structures & Algorithms (DSA), Full-Stack Web Development
+
+---
+
+### 📈 My Goals
+- [ ] Master Arrays, Strings, and core DSA concepts in C++.
+- [ ] Build interactive web applications using JavaScript.
+- [ ] Secure a high-paying Software Development Engineer (SDE) role.
